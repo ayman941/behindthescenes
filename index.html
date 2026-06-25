@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Behind the Scenes (شركة بهيند ذي سينز) - Premium media production and corporate business services based in Riyadh, Saudi Arabia. Dedicated to high-quality professional solutions.">
+    <title>Behind the Scenes | Media Production & Corporate Services</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dir-ltr">
+
+    <!-- Top Info Bar (Crucial for immediate verification check) -->
+    <div class="top-info-bar">
+        <div class="container bar-content">
+            <span class="bar-item"><i class="fa-solid fa-building-circle-check text-primary"></i> CR No: <strong>7023661643</strong></span>
+            <span class="bar-item"><i class="fa-solid fa-file-invoice-dollar text-primary"></i> VAT: <strong>310951877800003</strong></span>
+            <span class="bar-item"><i class="fa-solid fa-circle-check text-success"></i> Status: <strong class="badge-success">Active / نشط</strong></span>
+            <div class="lang-toggle-container">
+                <button id="lang-switch" class="lang-btn" aria-label="Toggle Language / تغيير اللغة">
+                    <i class="fa-solid fa-globe"></i> <span id="lang-text">العربية</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo-area" id="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="4" stroke-dasharray="8 4"/>
+                        <path d="M40 30L70 50L40 70V30Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-en">BEHIND THE SCENES</span>
+                    <span class="logo-ar">بهيند ذي سينز</span>
+                </div>
+            </a>
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#about" class="nav-link" id="link-about">About Us</a>
+                <a href="#legal" class="nav-link" id="link-legal">Verification Details</a>
+                <a href="#address" class="nav-link" id="link-address">Address</a>
+                <a href="#services" class="nav-link" id="link-services">Services</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact Us</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#home" class="mobile-link" id="mobile-link-home">Home</a>
+        <a href="#about" class="mobile-link" id="mobile-link-about">About Us</a>
+        <a href="#legal" class="mobile-link" id="mobile-link-legal">Verification Details</a>
+        <a href="#address" class="mobile-link" id="mobile-link-address">Address</a>
+        <a href="#services" class="mobile-link" id="mobile-link-services">Services</a>
+        <a href="#contact" class="mobile-link" id="mobile-link-contact">Contact Us</a>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-accent"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge" data-en="Media Production & Business Solutions" data-ar="الإنتاج الإعلامي وحلول الأعمال">Media Production & Business Solutions</span>
+                    <h1 class="hero-title" id="hero-title-en">Behind the Scenes <span class="text-gradient">| Turning Visions into Reality</span></h1>
+                    <h1 class="hero-title hidden-lang" id="hero-title-ar">شركة بهيند ذي سينز <span class="text-gradient">| تحويل الرؤى إلى واقع</span></h1>
+                    <p class="hero-subtitle" data-en="Premium corporate services and innovative solutions based in Riyadh, Kingdom of Saudi Arabia." data-ar="خدمات مؤسسية متميزة وحلول مبتكرة مقرها الرياض، المملكة العربية السعودية.">
+                        Premium corporate services and innovative solutions based in Riyadh, Kingdom of Saudi Arabia.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" id="btn-get-started" data-en="Contact Our Experts" data-ar="تواصل مع خبرائنا">Contact Our Experts</a>
+                        <a href="#legal" class="btn btn-secondary" id="btn-view-cr" data-en="Verification Documents" data-ar="وثائق التحقق">Verification Documents</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="lens-container">
+                        <div class="lens-ring outer"></div>
+                        <div class="lens-ring middle"></div>
+                        <div class="lens-ring inner">
+                            <i class="fa-solid fa-video lens-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wave-divider">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path d="M0,32L120,42.7C240,53,480,75,720,74.7C960,75,1200,53,1320,42.7L1440,32L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z" fill="var(--bg-main)"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-en="Who We Are" data-ar="من نحن">Who We Are</span>
+                    <h2 class="section-title" data-en="About Our Company" data-ar="نبذة عن الشركة">About Our Company</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-content">
+                        <p class="about-text leading-text" data-en="Behind the Scenes is a legally registered limited liability company operating in Riyadh, Saudi Arabia. We are dedicated to providing high-quality professional solutions and strategic business services tailored to meet global standards." data-ar="شركة بهيند ذي سينز هي شركة ذات مسؤولية محدودة مسجلة بشكل قانوني وتعمل في مدينة الرياض، المملكة العربية السعودية. نحن مكرسون لتقديم حلول مهنية عالية الجودة وخدمات أعمال استراتيجية مصممة خصيصًا لتلبية المعايير العالمية.">
+                            Behind the Scenes is a legally registered limited liability company operating in Riyadh, Saudi Arabia. We are dedicated to providing high-quality professional solutions and strategic business services tailored to meet global standards.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-gavel"></i></div>
+                                <div class="highlight-info">
+                                    <h4 data-en="Entity Type" data-ar="نوع الكيان">Entity Type</h4>
+                                    <p data-en="Limited Liability Company (LLC)" data-ar="شركة ذات مسؤولية محدودة">Limited Liability Company (LLC)</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="highlight-info">
+                                    <h4 data-en="Headquarters" data-ar="المقر الرئيسي">Headquarters</h4>
+                                    <p data-en="Riyadh, Saudi Arabia" data-ar="الرياض، المملكة العربية السعودية">Riyadh, Saudi Arabia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-features">
+                        <div class="feature-card">
+                            <i class="fa-solid fa-clapperboard feature-card-icon"></i>
+                            <h3 data-en="Media Production" data-ar="الإنتاج الإعلامي">Media Production</h3>
+                            <p data-en="Delivering high-end corporate filmmaking, commercial production, and storytelling that connects brands with audiences." data-ar="نقدم خدمات إنتاج الأفلام المؤسسية الراقية، وإنتاج الإعلانات التجارية، ورواية القصص التي تربط العلامات التجارية بجمهورها.">Delivering high-end corporate filmmaking, commercial production, and storytelling that connects brands with audiences.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-chart-line feature-card-icon"></i>
+                            <h3 data-en="Business Services" data-ar="خدمات الأعمال">Business Services</h3>
+                            <p data-en="Providing professional solutions, strategic consultation, operational setups, and localization services in KSA." data-ar="تقديم الحلول المهنية، والاستشارات الاستراتيجية، والتهيئة التشغيلية وخدمات التوطين في المملكة العربية السعودية.">Providing professional solutions, strategic consultation, operational setups, and localization services in KSA.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legal & Verification Data Section -->
+        <section id="legal" class="legal-section">
+            <div class="section-bg-gradient"></div>
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag" data-en="Meta Business Verification" data-ar="التحقق من أعمال ميتا">Meta Business Verification</span>
+                    <h2 class="section-title text-light" data-en="Official Registration & Legal Data" data-ar="السجل التجاري والبيانات القانونية">Official Registration & Legal Data</h2>
+                    <p class="section-subtitle text-muted" data-en="Verified corporate details as recorded by the Ministry of Commerce and governmental entities in KSA." data-ar="تفاصيل الشركة الموثقة كما هي مسجلة لدى وزارة التجارة والجهات الحكومية في المملكة العربية السعودية.">Verified corporate details as recorded by the Ministry of Commerce and governmental entities in KSA.</p>
+                    <div class="underline center"></div>
+                </div>
+
+                <!-- Verification Info Grid -->
+                <div class="verification-certificate">
+                    <div class="cert-header">
+                        <div class="cert-badge">
+                            <i class="fa-solid fa-shield-halved badge-verified-icon"></i>
+                            <div>
+                                <span class="badge-status-tag" data-en="ACTIVE REGISTRATION" data-ar="سجل تجاري نشط">ACTIVE REGISTRATION</span>
+                                <p class="badge-verified-subtitle" data-en="Ministry of Commerce Certified" data-ar="موثق من وزارة التجارة">Ministry of Commerce Certified</p>
+                            </div>
+                        </div>
+                        <div class="cert-stamp">
+                            <span data-en="VERIFIED" data-ar="معتمد">VERIFIED</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-body">
+                        <!-- Bilingual Info Grid -->
+                        <div class="legal-grid">
+                            
+                            <!-- Block 1: Legal Name -->
+                            <div class="legal-item">
+                                <div class="legal-icon"><i class="fa-solid fa-file-signature"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="Legal Company Name" data-ar="اسم الشركة القانوني">Legal Company Name</span>
+                                    <div class="value-group">
+                                        <div class="val-en">Behind the Scenes</div>
+                                        <div class="val-ar">شركة بهيند ذي سينز</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Block 2: CR Number -->
+                            <div class="legal-item highlighted">
+                                <div class="legal-icon"><i class="fa-solid fa-id-card"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="Unified National Number (CR/License)" data-ar="الرقم الوطني الموحد (السجل التجاري)">Unified National Number (CR/License)</span>
+                                    <div class="value-group">
+                                        <div class="val-large text-primary" id="cr-number">7023661643</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Block 3: VAT -->
+                            <div class="legal-item highlighted">
+                                <div class="legal-icon"><i class="fa-solid fa-percent"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="VAT Registration Number" data-ar="الرقم الضريبي (الرقم التعريفي لضريبة القيمة المضافة)">VAT Registration Number</span>
+                                    <div class="value-group">
+                                        <div class="val-large text-primary" id="vat-number">310951877800003</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Block 4: CR Registration Date -->
+                            <div class="legal-item">
+                                <div class="legal-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="Registration Date" data-ar="تاريخ التسجيل">Registration Date</span>
+                                    <div class="value-group">
+                                        <div class="val-en">13/06/2021</div>
+                                        <div class="val-ar" style="font-size: 0.9em; opacity: 0.8;">١٣ / ٠٦ / ٢٠٢١ مـ</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Block 5: Entity Type -->
+                            <div class="legal-item">
+                                <div class="legal-icon"><i class="fa-solid fa-building"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="Entity Legal Form" data-ar="الشكل النظامي للكيان">Entity Legal Form</span>
+                                    <div class="value-group">
+                                        <div class="val-en">Limited Liability Company</div>
+                                        <div class="val-ar">شركة ذات مسؤولية محدودة</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Block 6: Status -->
+                            <div class="legal-item">
+                                <div class="legal-icon"><i class="fa-solid fa-circle-check text-success"></i></div>
+                                <div class="legal-details">
+                                    <span class="label" data-en="Commercial Registration Status" data-ar="حالة السجل التجاري">Commercial Registration Status</span>
+                                    <div class="value-group">
+                                        <div class="val-en text-success"><strong>Active</strong></div>
+                                        <div class="val-ar text-success"><strong>نشط</strong></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official National Address Section -->
+        <section id="address" class="address-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-en="Registered Address" data-ar="العنوان الوطني المسجل">Registered Address</span>
+                    <h2 class="section-title" data-en="Official National Address" data-ar="العنوان الوطني الرسمي">Official National Address</h2>
+                    <p class="section-subtitle text-muted" data-en="Official contact point registered in Saudi Post (SPL) for communications." data-ar="نقطة الاتصال الرسمية المسجلة لدى البريد السعودي (سبل) للمراسلات.">Official contact point registered in Saudi Post (SPL) for communications.</p>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="address-grid">
+                    <!-- Visual Address Card (styled like Saudi Post document) -->
+                    <div class="address-card">
+                        <div class="address-card-header">
+                            <div class="national-logo">
+                                <i class="fa-solid fa-envelope-open-text logo-address-icon"></i>
+                                <div>
+                                    <h4>Saudi National Address</h4>
+                                    <p>المملكة العربية السعودية | العنوان الوطني</p>
+                                </div>
+                            </div>
+                            <span class="short-address-badge">Short Address: <strong>RGMA6822</strong></span>
+                        </div>
+                        
+                        <div class="address-card-body">
+                            <div class="address-meta-grid">
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Country" data-ar="الدولة">Country</span>
+                                    <span class="val">Kingdom of Saudi Arabia (المملكة العربية السعودية)</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="City" data-ar="المدينة">City</span>
+                                    <span class="val">Riyadh (الرياض)</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="District" data-ar="الحي">District</span>
+                                    <span class="val">North Mathar Dist. (حي المعذر الشمالي)</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Street" data-ar="الشارع">Street</span>
+                                    <span class="val">Al Takhasusi St. (شارع التخصصي)</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Building Number" data-ar="رقم المبنى">Building Number</span>
+                                    <span class="val text-primary highlight-text">6822</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Postal Code" data-ar="الرمز البريدي">Postal Code</span>
+                                    <span class="val">12332</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Secondary Number" data-ar="الرقم الإضافي">Secondary Number</span>
+                                    <span class="val">3550</span>
+                                </div>
+                                <div class="address-meta-item">
+                                    <span class="label" data-en="Short Address" data-ar="العنوان المختصر">Short Address</span>
+                                    <span class="val text-primary highlight-text">RGMA6822</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Representation Map Block -->
+                    <div class="address-map-placeholder">
+                        <div class="map-overlay">
+                            <div class="map-marker-pin">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="map-popup">
+                                <h5>Behind the Scenes</h5>
+                                <p>Al Takhasusi, Riyadh, KSA</p>
+                            </div>
+                        </div>
+                        <!-- Stylized SVG Map representing Riyadh and Street Layout -->
+                        <svg class="map-svg-graphic" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" rx="16" fill="#1b2535"/>
+                            <!-- Streets grid pattern -->
+                            <path d="M0 80 H400 M0 210 H400 M120 0 V300 M270 0 V300" stroke="#2d3a4f" stroke-width="12"/>
+                            <!-- Diagonal Al Takhasusi highway representation -->
+                            <path d="M-50 350 L450 -50" stroke="var(--color-primary-light)" stroke-width="20" stroke-opacity="0.3"/>
+                            <path d="M-50 350 L450 -50" stroke="var(--color-primary)" stroke-dasharray="10 6" stroke-width="2"/>
+                            <!-- Label -->
+                            <text x="210" y="30" fill="#4b5e78" font-size="11" font-family="Inter">King Khalid Rd.</text>
+                            <text x="135" y="150" fill="var(--color-primary-light)" font-size="12" font-family="Cairo" font-weight="bold" transform="rotate(-38, 135, 150)">شارع التخصصي (Al Takhasusi)</text>
+                            <circle cx="210" cy="170" r="8" fill="var(--color-primary)" opacity="0.6"/>
+                            <circle cx="210" cy="170" r="4" fill="var(--color-primary)"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag" data-en="What We Do" data-ar="خدماتنا">What We Do</span>
+                    <h2 class="section-title" data-en="Our Services" data-ar="خدماتنا وحلولنا">Our Services</h2>
+                    <p class="section-subtitle text-muted" data-en="Bespoke media production capabilities and corporate business solutions designed to support entities in Riyadh and globally." data-ar="إمكانيات إنتاج إعلامي مخصصة وحلول أعمال مؤسسية مصممة لدعم الشركات في الرياض وعالمياً.">Bespoke media production capabilities and corporate business solutions designed to support entities in Riyadh and globally.</p>
+                    <div class="underline center"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-film"></i></div>
+                        <h3 data-en="Corporate Media Production" data-ar="الإنتاج الإعلامي للمنشآت">Corporate Media Production</h3>
+                        <p data-en="High-caliber video production, visual marketing materials, documentary filming, and promotional assets for commercial enterprises." data-ar="إنتاج فيديو عالي الجودة، ومواد التسويق البصري، وتصوير الأفلام الوثائقية، والأصول الترويجية للمؤسسات التجارية.">High-caliber video production, visual marketing materials, documentary filming, and promotional assets for commercial enterprises.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3 data-en="Business Services & Consulting" data-ar="خدمات واستشارات الأعمال">Business Services & Consulting</h3>
+                        <p data-en="Strategic consulting and localization services helping international companies establish and optimize operations in the KSA market." data-ar="خدمات الاستشارات الاستراتيجية والتوطين التي تساعد الشركات الدولية على تأسيس وتحسين عملياتها في السوق السعودي.">Strategic consulting and localization services helping international companies establish and optimize operations in the KSA market.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-photo-film"></i></div>
+                        <h3 data-en="Post-Production & Editing" data-ar="عمليات ما بعد الإنتاج والمونتاج">Post-Production & Editing</h3>
+                        <p data-en="State-of-the-art video editing, visual effects, color grading, sound engineering, and multi-platform media optimization." data-ar="أحدث تقنيات تحرير الفيديو والمؤثرات البصرية وتصحيح الألوان والهندسة الصوتية وتحسين الوسائط لمنصات متعددة.">State-of-the-art video editing, visual effects, color grading, sound engineering, and multi-platform media optimization.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                        <h3 data-en="Creative Campaign Strategy" data-ar="استراتيجيات الحملات الإبداعية">Creative Campaign Strategy</h3>
+                        <p data-en="Design and executions of comprehensive brand campaigns tailored for the cultural and regulatory environment of Saudi Arabia." data-ar="تصميم وتنفيذ حملات تجارية شاملة مخصصة تتناسب مع البيئة الثقافية والتنظيمية في المملكة العربية السعودية.">Design and executions of comprehensive brand campaigns tailored for the cultural and regulatory environment of Saudi Arabia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</span>
+                    <h2 class="section-title" data-en="Contact Us" data-ar="تواصل معنا اليوم">Contact Us</h2>
+                    <p class="section-subtitle text-muted" data-en="Contact our support and client services team or request a business verification consultation." data-ar="تواصل مع فريق الدعم وخدمة العملاء أو اطلب استشارة حول خدماتنا وحلولنا.">Contact our support and client services team or request a business verification consultation.</p>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Direct Details Card -->
+                    <div class="contact-info-cards">
+                        
+                        <div class="info-details-box">
+                            <div class="info-details-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-details-text">
+                                <h4 data-en="Support Phone" data-ar="هاتف الدعم الموحد">Support Phone</h4>
+                                <a href="tel:+9661900" class="info-link">+966 1900</a>
+                            </div>
+                        </div>
+
+                        <div class="info-details-box">
+                            <div class="info-details-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-details-text">
+                                <h4 data-en="Official Email" data-ar="البريد الإلكتروني الرسمي">Official Email</h4>
+                                <a href="mailto:info@behindthescenes.sa" class="info-link">info@behindthescenes.sa</a>
+                            </div>
+                        </div>
+
+                        <div class="info-details-box">
+                            <div class="info-details-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="info-details-text">
+                                <h4 data-en="Business Hours" data-ar="ساعات العمل الرسمية">Business Hours</h4>
+                                <p data-en="Sunday - Thursday: 8:00 AM - 5:00 PM (AST)" data-ar="الأحد - الخميس: 8:00 صباحاً - 5:00 مساءً">Sunday - Thursday: 8:00 AM - 5:00 PM (AST)</p>
+                            </div>
+                        </div>
+
+                        <div class="info-details-box">
+                            <div class="info-details-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-details-text">
+                                <h4 data-en="Registered Head Office" data-ar="المكتب المسجل الرئيسي">Registered Head Office</h4>
+                                <p data-en="Al Takhasusi Road, North Mathar District, Riyadh, Kingdom of Saudi Arabia" data-ar="طريق التخصصي، حي المعذر الشمالي، الرياض، المملكة العربية السعودية">Al Takhasusi Road, North Mathar District, Riyadh, Kingdom of Saudi Arabia</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Contact Form Box -->
+                    <div class="contact-form-box">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe" aria-required="true">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" data-en="Email Address (Domain Matching)" data-ar="البريد الإلكتروني (يفضل متطابق مع النطاق)">Email Address (Domain Matching)</label>
+                                <input type="email" id="form-email" name="email" required placeholder="info@yourdomain.com" aria-required="true">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message" data-en="Message" data-ar="نص الرسالة">Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Write your message here..." aria-required="true"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+                        </form>
+                        <div id="form-feedback" class="form-feedback hidden"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <div class="logo-area light">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="4" stroke-dasharray="8 4"/>
+                            <path d="M40 30L70 50L40 70V30Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-en">BEHIND THE SCENES</span>
+                        <span class="logo-ar">بهيند ذي سينز</span>
+                    </div>
+                </div>
+                <p class="footer-desc" data-en="Dedicated to providing high-quality professional solutions and strategic business services operating in Riyadh, Saudi Arabia." data-ar="شركة مسجلة ذات مسؤولية محدودة بالرياض، ملتزمة بتقديم خدمات أعمال واستشارات إنتاج إعلامي عالية الكفاءة بمقاييس عالمية.">
+                    Dedicated to providing high-quality professional solutions and strategic business services operating in Riyadh, Saudi Arabia.
+                </p>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="footer-link-col">
+                    <h5 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#legal">Legal Documents</a></li>
+                        <li><a href="#address">National Address</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-link-col">
+                    <h5 data-en="Registration Data" data-ar="بيانات القيد">Registration Data</h5>
+                    <div class="footer-legal-snippet">
+                        <p><strong>UNN/CR:</strong> 7023661643</p>
+                        <p><strong>VAT Number:</strong> 310951877800003</p>
+                        <p><strong>CR Date:</strong> 13/06/2021</p>
+                        <p><strong>Status:</strong> Active / نشط</p>
+                        <p><strong>Form:</strong> LLC / ذات مسؤولية محدودة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright" id="copyright-text">
+                    &copy; 2026 Behind the Scenes Co. All Rights Reserved. Unified National No: 7023661643 | VAT No: 310951877800003.
+                </p>
+                <div class="footer-meta-stamps">
+                    <span class="stamp-pill"><i class="fa-solid fa-circle-check"></i> Meta Verified Layout</span>
+                    <span class="stamp-pill"><i class="fa-solid fa-globe"></i> KSA Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
